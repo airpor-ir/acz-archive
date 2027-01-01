@@ -1,0 +1,3 @@
+direction,id,date,date_jalali,flight_number,airline_en,airline_fa,airport_en,airport_fa,flight_type,scheduled,estimated,actual,dispatch_status_en,dispatch_status_fa,remark_en,remark_fa,board_status_en,board_status_fa,belt,board_registration,board_aircraft,gate,check_in_text,id_control,first_seen,last_seen,gone_at,changes
+arrivals,IRM1085,2027-01-02,1405-10-12,IRM1085,Mahan Air,ماهان,Tehran,تهران,domestic,2027-01-02T10:15:00,,,On Time,طبق برنامه,,,,طبق برنامه,,,,,,,2027-01-01T18:43:26+03:30,,,0
+departures,IRM1084,2027-01-02,1405-10-12,IRM1084,Mahan Air,ماهان,Tehran,تهران,domestic,2027-01-02T11:05:00,,,On Time,طبق برنامه,,,,طبق برنامه,,,,,,,2027-01-01T18:43:26+03:30,,,0
